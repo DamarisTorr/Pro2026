@@ -1,0 +1,34 @@
+.contenedor{
+    background-color: rgb(14, 29, 94);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                         "menu menu menu"
+                         "cartilla1 cartilla2 carrousel"
+                         "pie pie pie";
+}.titulo{
+    background-color: rgb(252, 191, 111);
+    grid-area: titulo;
+    padding: 10px;
+}.menu{
+    background-color: rgb(236, 205, 139);
+    grid-area: menu;
+}
+.cartilla1{
+    background-color: rgb(154, 207, 207);
+    grid-area: cartilla1;
+}.cartilla2{
+    background-color: rgb(185, 238, 164);
+    grid-area: cartilla2;
+}.carrousel{
+    background-color: rgb(243, 235, 162);
+    grid-area: carrousel;
+}.pie{
+    background-color: rgb(4, 54, 73);
+    grid-area: pie;
+}h5{
+    color: rgb(207, 235, 221);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
